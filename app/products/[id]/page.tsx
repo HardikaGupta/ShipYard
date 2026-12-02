@@ -1,11 +1,32 @@
 // app/products/[id]/page.tsx
+import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getProduct, products } from "../../data/products";
+import LazyReviews from "./LazyReviews";
 
 // Pre-build one static page per product at build time.
 export function generateStaticParams() {
   return products.map((product) => ({ id: product.id }));
+}
+
+// Each product page gets its own title and description.
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ id: string }>;
+}): Promise<Metadata> {
+  const { id } = await params;
+  const product = getProduct(id);
+
+  if (!product) {
+    return { title: "Product not found | ShipYard" };
+  }
+
+  return {
+    title: `${product.name} | ShipYard`,
+    description: product.tagline,
+  };
 }
 
 // In newer Next.js versions, params is a Promise, so we await it.
@@ -47,6 +68,8 @@ export default async function ProductPage({
           </ul>
         </div>
       </article>
+
+      <LazyReviews productName={product.name} />
     </main>
   );
 }
