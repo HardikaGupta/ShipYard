@@ -214,3 +214,24 @@ a {
   color: #9aa0b4;
   margin-top: 3rem;
 }
+/* Loading and error states */
+.state-box {
+  text-align: center;
+  padding: 5rem 0;
+}
+.state-title {
+  font-size: 2rem;
+}
+.state-msg {
+  color: #9aa0b4;
+  margin: 0.5rem 0 1.5rem;
+}
+.state-btn {
+  background: #6c8cff;
+  color: #0f1115;
+  border: none;
+  border-radius: 10px;
+  padding: 0.6rem 1.2rem;
+  font-weight: 600;
+  cursor: pointer;
+}
