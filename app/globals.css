@@ -174,3 +174,43 @@ a {
     grid-template-columns: 1fr;
   }
 }
+/* Reviews */
+.reviews {
+  margin-top: 3rem;
+}
+.reviews-title {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+}
+.reviews-list {
+  list-style: none;
+  display: grid;
+  gap: 0.8rem;
+}
+.review {
+  background: #181b22;
+  border: 1px solid #262a35;
+  border-radius: 12px;
+  padding: 1rem;
+}
+.review-head {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.3rem;
+}
+.review-stars {
+  color: #f5c542;
+}
+.review-btn {
+  margin-top: 0.6rem;
+  background: none;
+  border: 1px solid #3a4052;
+  color: #c3c8d8;
+  border-radius: 8px;
+  padding: 0.25rem 0.7rem;
+  cursor: pointer;
+}
+.reviews-loading {
+  color: #9aa0b4;
+  margin-top: 3rem;
+}
