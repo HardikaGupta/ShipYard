@@ -73,6 +73,7 @@ a {
   border-color: #3a4052;
 }
 .card-art {
+  position: relative;
   height: 150px;
   display: flex;
   align-items: center;
