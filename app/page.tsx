@@ -1,6 +1,13 @@
 // app/page.tsx
+import type { Metadata } from "next";
 import ProductCard from "./components/ProductCard";
 import { products } from "./data/products";
+
+export const metadata: Metadata = {
+  title: "ShipYard | Gear for people who build, run, and explore",
+  description:
+    "Browse the ShipYard catalog of sneakers, audio, wearables and gadgets.",
+};
 
 export default function HomePage() {
   return (
